@@ -1,3 +1,5 @@
+'use strict'
+
 //Importing the required modules
 import * as tf from "@tensorflow/tfjs-node"
 import fs from "fs"
